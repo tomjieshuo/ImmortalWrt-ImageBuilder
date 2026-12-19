@@ -57,6 +57,20 @@ PACKAGES="$PACKAGES luci-i18n-package-manager-zh-cn"
 PACKAGES="$PACKAGES luci-i18n-ttyd-zh-cn"
 PACKAGES="$PACKAGES openssh-sftp-server"
 
+# Honk eBPF dependencies
+PACKAGES="$PACKAGES kmod-veth"
+PACKAGES="$PACKAGES kmod-sched-core"
+PACKAGES="$PACKAGES kmod-sched-bpf"
+PACKAGES="$PACKAGES kmod-nft-core"
+PACKAGES="$PACKAGES kmod-nft-queue"
+PACKAGES="$PACKAGES kmod-nfnetlink-queue"
+PACKAGES="$PACKAGES kmod-nf-conntrack"
+
+# Optional network features
+PACKAGES="$PACKAGES kmod-tun"
+PACKAGES="$PACKAGES ip-full"
+PACKAGES="$PACKAGES bpftool-full"
+
 # 文件管理器
 PACKAGES="$PACKAGES luci-i18n-filemanager-zh-cn"
 # ======== shell/apk-custom-packages.sh =======
